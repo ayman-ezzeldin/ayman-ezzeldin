@@ -65,6 +65,7 @@
 
 | Project | Highlights | Links |
 | :--- | :--- | :--- |
+| **rosheta.care** *(Flagship)* | Egyptian smart medical records & geospatial doctor map (`NestJS 12`, `PostGIS`, `Prisma`, `Next.js 14 PWA`, `Leaflet`, Arabic PDF QR cards, `Vitest`) | [Case Study](https://ayman-ezz.vercel.app/projects/rosheta-care) |
 | **Nexus Commerce** | Multi-vendor e-commerce monorepo (`pnpm`, NestJS, Prisma, PostgreSQL, Redis, Next.js Store & Admin, Docker Compose) | [Case Study](https://ayman-ezz.vercel.app/projects/nexus-commerce) |
 | **Postiz Self-Hosted & n8n** | Self-hosted multi-container Postiz stack on Linux VPS (Coolify, Postgres, Redis, Temporal) + Meta Graph API v23 workflow | [Case Study](https://ayman-ezz.vercel.app/projects/postiz-coolify-n8n) · [Live](https://postezz.luminamedia.agency/launches) |
 | **AINO** *(Graduation Project)* | Node-based AI workflow builder with React Flow & OpenAI API optimized for 1000+ nodes | [Case Study](https://ayman-ezz.vercel.app/projects/aino) · [Live](https://ai-gen-jmaz.vercel.app/) · [Repo](https://github.com/ayman-ezzeldin/AiGen) |
